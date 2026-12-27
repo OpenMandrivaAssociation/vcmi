@@ -8,8 +8,8 @@
 
 Summary:	Open-source reimplementation and extension of the Heroes III game engine
 Name:		vcmi
-Version:	1.7.5
-Release:	3
+Version:	1.8.0
+Release:	1
 License:	GPLv2+
 Group:		Games/Strategy
 Url:		https://www.vcmi.eu/
@@ -31,6 +31,7 @@ BuildRequires:	pkgconfig(libavcodec)
 BuildRequires:	pkgconfig(libavformat)
 BuildRequires:	pkgconfig(libavutil)
 BuildRequires:	pkgconfig(libswscale)
+BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(libunwind-llvm)
 BuildRequires:	pkgconfig(libsquish)
 BuildRequires:	qt6-qttools
@@ -90,11 +91,11 @@ http://wiki.vcmi.eu/index.php?title=Installation_on_Linux
 
 %prep
 %setup -q -n %{name}-%{version}
-cd AI
-rmdir FuzzyLite
-tar xf %{S:1}
-mv fuzzylite-* FuzzyLite
-cd ..
+#cd AI
+#rmdir FuzzyLite
+#tar xf %{S:1}
+#mv fuzzylite-* FuzzyLite
+#cd ..
 cd test
 rmdir googletest
 tar xf %{S:2}
