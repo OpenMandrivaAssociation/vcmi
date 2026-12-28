@@ -82,7 +82,7 @@ http://wiki.vcmi.eu/index.php?title=Installation_on_Linux
 %{_iconsdir}/hicolor/*x*/apps/vcmieditor.png
 %{_iconsdir}/hicolor/scalable/apps/vcmiclient.svg
 %{_libdir}/*.so
-%{_libdir}/AI/
+#{_libdir}/AI/
 %{_bindir}/%{name}*
 %{_datadir}/%{name}/
 %{_datadir}/metainfo/eu.vcmi.VCMI.metainfo.xml
